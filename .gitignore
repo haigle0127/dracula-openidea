@@ -1,0 +1,24 @@
+# Local builds and release assets
+/dist/
+/target/
+*.oiplugin
+*.oiplugin.sha256
+
+# Publisher keys and local credentials
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+
+# Local editor and OS state
+.openidea/
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.py[cod]

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 320" font-family="monospace" font-size="18">
+<title>Dracula · Colorful · Alucard</title>
+<g transform="translate(0 0)">
+<rect width="372" height="320" rx="15" fill="#3a3d4c"/>
+<rect x="1" y="52" width="370" height="267" rx="14" fill="#282a36"/>
+<text x="21" y="34" font-family="sans-serif" font-weight="bold" font-size="21" fill="#f8f8f2">Dracula</text>
+<circle cx="251" cy="26" r="7" fill="#ff79c6"/>
+<circle cx="274" cy="26" r="7" fill="#bd93f9"/>
+<circle cx="297" cy="26" r="7" fill="#8be9fd"/>
+<circle cx="320" cy="26" r="7" fill="#50fa7b"/>
+<circle cx="343" cy="26" r="7" fill="#f1fa8c"/>
+<text x="17" y="87" fill="#a3a5ba">1</text>
+<text x="45" y="87" xml:space="preserve"><tspan fill="#6272a4">// One more line before dawn</tspan></text>
+<text x="17" y="115" fill="#a3a5ba">2</text>
+<text x="45" y="115" xml:space="preserve"><tspan fill="#ff79c6">class </tspan><tspan fill="#8be9fd">Vampire</tspan><tspan fill="#f8f8f2"> {</tspan></text>
+<text x="17" y="143" fill="#a3a5ba">3</text>
+<text x="45" y="143" xml:space="preserve"><tspan fill="#8be9fd">  String </tspan><tspan fill="#f8f8f2">name</tspan><tspan fill="#f8f8f2"> = </tspan><tspan fill="#f1fa8c">"Dracula"</tspan><tspan fill="#f8f8f2">;</tspan></text>
+<text x="17" y="171" fill="#a3a5ba">4</text>
+<text x="45" y="171" xml:space="preserve"></text>
+<text x="17" y="199" fill="#a3a5ba">5</text>
+<text x="45" y="199" xml:space="preserve"><tspan fill="#ff79c6">  int </tspan><tspan fill="#50fa7b">age</tspan><tspan fill="#f8f8f2">(</tspan><tspan fill="#ff79c6">int </tspan><tspan fill="#ffb86c">year</tspan><tspan fill="#f8f8f2">) {</tspan></text>
+<text x="17" y="227" fill="#a3a5ba">6</text>
+<text x="45" y="227" xml:space="preserve"><tspan fill="#ff79c6">    return </tspan><tspan fill="#ffb86c">year</tspan><tspan fill="#f8f8f2"> - </tspan><tspan fill="#bd93f9">1897</tspan><tspan fill="#f8f8f2">;</tspan></text>
+<text x="17" y="255" fill="#a3a5ba">7</text>
+<text x="45" y="255" xml:space="preserve"><tspan fill="#f8f8f2">  }</tspan></text>
+<text x="17" y="283" fill="#a3a5ba">8</text>
+<text x="45" y="283" xml:space="preserve"><tspan fill="#f8f8f2">}</tspan></text>
+<rect x="21" y="299" width="52" height="4" rx="2" fill="#ff5555"/>
+<rect x="76" y="299" width="52" height="4" rx="2" fill="#ff79c6"/>
+<rect x="131" y="299" width="52" height="4" rx="2" fill="#bd93f9"/>
+<rect x="186" y="299" width="52" height="4" rx="2" fill="#8be9fd"/>
+<rect x="241" y="299" width="52" height="4" rx="2" fill="#50fa7b"/>
+<rect x="296" y="299" width="52" height="4" rx="2" fill="#f1fa8c"/>
+</g>
+<g transform="translate(384 0)">
+<rect width="372" height="320" rx="15" fill="#3a3d4c"/>
+<rect x="1" y="52" width="370" height="267" rx="14" fill="#282a36"/>
+<text x="21" y="34" font-family="sans-serif" font-weight="bold" font-size="21" fill="#f8f8f2">Colorful</text>
+<circle cx="251" cy="26" r="7" fill="#ff79c6"/>
+<circle cx="274" cy="26" r="7" fill="#bd93f9"/>
+<circle cx="297" cy="26" r="7" fill="#8be9fd"/>
+<circle cx="320" cy="26" r="7" fill="#50fa7b"/>
+<circle cx="343" cy="26" r="7" fill="#f1fa8c"/>
+<text x="17" y="87" fill="#a3a5ba">1</text>
+<text x="45" y="87" xml:space="preserve"><tspan fill="#98afff">// One more line before dawn</tspan></text>
+<text x="17" y="115" fill="#a3a5ba">2</text>
+<text x="45" y="115" xml:space="preserve"><tspan fill="#ff79c6">class </tspan><tspan fill="#8be9fd">Vampire</tspan><tspan fill="#f8f8f2"> {</tspan></text>
+<text x="17" y="143" fill="#a3a5ba">3</text>
+<text x="45" y="143" xml:space="preserve"><tspan fill="#8be9fd">  String </tspan><tspan fill="#ffb86c">name</tspan><tspan fill="#f8f8f2"> = </tspan><tspan fill="#f1fa8c">"Dracula"</tspan><tspan fill="#f8f8f2">;</tspan></text>
+<text x="17" y="171" fill="#a3a5ba">4</text>
+<text x="45" y="171" xml:space="preserve"></text>
+<text x="17" y="199" fill="#a3a5ba">5</text>
+<text x="45" y="199" xml:space="preserve"><tspan fill="#ff79c6">  int </tspan><tspan fill="#50fa7b">age</tspan><tspan fill="#f8f8f2">(</tspan><tspan fill="#ff79c6">int </tspan><tspan fill="#b9bcd1">year</tspan><tspan fill="#f8f8f2">) {</tspan></text>
+<text x="17" y="227" fill="#a3a5ba">6</text>
+<text x="45" y="227" xml:space="preserve"><tspan fill="#ff79c6">    return </tspan><tspan fill="#b9bcd1">year</tspan><tspan fill="#f8f8f2"> - </tspan><tspan fill="#bd93f9">1897</tspan><tspan fill="#f8f8f2">;</tspan></text>
+<text x="17" y="255" fill="#a3a5ba">7</text>
+<text x="45" y="255" xml:space="preserve"><tspan fill="#f8f8f2">  }</tspan></text>
+<text x="17" y="283" fill="#a3a5ba">8</text>
+<text x="45" y="283" xml:space="preserve"><tspan fill="#f8f8f2">}</tspan></text>
+<rect x="21" y="299" width="52" height="4" rx="2" fill="#ff5555"/>
+<rect x="76" y="299" width="52" height="4" rx="2" fill="#ff79c6"/>
+<rect x="131" y="299" width="52" height="4" rx="2" fill="#bd93f9"/>
+<rect x="186" y="299" width="52" height="4" rx="2" fill="#8be9fd"/>
+<rect x="241" y="299" width="52" height="4" rx="2" fill="#50fa7b"/>
+<rect x="296" y="299" width="52" height="4" rx="2" fill="#f1fa8c"/>
+</g>
+<g transform="translate(768 0)">
+<rect width="372" height="320" rx="15" fill="#ece9df"/>
+<rect x="1" y="52" width="370" height="267" rx="14" fill="#fffbeb"/>
+<text x="21" y="34" font-family="sans-serif" font-weight="bold" font-size="21" fill="#1f1f1f">Alucard</text>
+<circle cx="251" cy="26" r="7" fill="#a3144d"/>
+<circle cx="274" cy="26" r="7" fill="#a34d14"/>
+<circle cx="297" cy="26" r="7" fill="#644ac9"/>
+<circle cx="320" cy="26" r="7" fill="#786515"/>
+<circle cx="343" cy="26" r="7" fill="#14710a"/>
+<text x="17" y="87" fill="#6c664b">1</text>
+<text x="45" y="87" xml:space="preserve"><tspan fill="#6c664b">// One more line before dawn</tspan></text>
+<text x="17" y="115" fill="#6c664b">2</text>
+<text x="45" y="115" xml:space="preserve"><tspan fill="#a3144d">class </tspan><tspan fill="#644ac9">Vampire</tspan><tspan fill="#1f1f1f"> {</tspan></text>
+<text x="17" y="143" fill="#6c664b">3</text>
+<text x="45" y="143" xml:space="preserve"><tspan fill="#644ac9">  String </tspan><tspan fill="#644ac9">name</tspan><tspan fill="#1f1f1f"> = </tspan><tspan fill="#14710a">"Dracula"</tspan><tspan fill="#1f1f1f">;</tspan></text>
+<text x="17" y="171" fill="#6c664b">4</text>
+<text x="45" y="171" xml:space="preserve"></text>
+<text x="17" y="199" fill="#6c664b">5</text>
+<text x="45" y="199" xml:space="preserve"><tspan fill="#a3144d">  int </tspan><tspan fill="#786515">age</tspan><tspan fill="#1f1f1f">(</tspan><tspan fill="#a3144d">int </tspan><tspan fill="#644ac9">year</tspan><tspan fill="#1f1f1f">) {</tspan></text>
+<text x="17" y="227" fill="#6c664b">6</text>
+<text x="45" y="227" xml:space="preserve"><tspan fill="#a3144d">    return </tspan><tspan fill="#644ac9">year</tspan><tspan fill="#1f1f1f"> - </tspan><tspan fill="#a34d14">1897</tspan><tspan fill="#1f1f1f">;</tspan></text>
+<text x="17" y="255" fill="#6c664b">7</text>
+<text x="45" y="255" xml:space="preserve"><tspan fill="#1f1f1f">  }</tspan></text>
+<text x="17" y="283" fill="#6c664b">8</text>
+<text x="45" y="283" xml:space="preserve"><tspan fill="#1f1f1f">}</tspan></text>
+<rect x="21" y="299" width="52" height="4" rx="2" fill="#cb3a2a"/>
+<rect x="76" y="299" width="52" height="4" rx="2" fill="#a3144d"/>
+<rect x="131" y="299" width="52" height="4" rx="2" fill="#644ac9"/>
+<rect x="186" y="299" width="52" height="4" rx="2" fill="#036a96"/>
+<rect x="241" y="299" width="52" height="4" rx="2" fill="#14710a"/>
+<rect x="296" y="299" width="52" height="4" rx="2" fill="#846e15"/>
+</g>
+</svg>

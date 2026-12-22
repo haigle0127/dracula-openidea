@@ -1,0 +1,35 @@
+id = "haigle0127.dracula-openidea"
+name = "Dracula For openIDEA"
+version = "1.0.0"
+description = "Dracula 经典深色、Colorful、Alucard 暖白及三款 Islands 主题。由 haigle0127 移植自 Zihan Ma 和社区维护的 Dracula for JetBrains，覆盖工作台、编辑器、终端和 Git 差异视图。"
+authors = ["haigle0127 (OpenIDEA port)", "Zeno Rocha and Dracula Theme contributors", "Zihan Ma and contributors (JetBrains theme)"]
+homepage = "https://github.com/haigle0127/dracula-openidea"
+change-notes = "1.0.0 首发。提供六款界面主题和三套编辑器配色，补齐 Java 注解、泛型参数、彩虹括号、终端 ANSI 色和 Git 变更标记。"
+license = "MIT"
+engines.openidea = "^1.2"
+categories = ["themes"]
+icon = "icon.svg"
+
+[[contributes.themes]]
+path = "themes/dracula.theme.json"
+editor-scheme = "themes/dracula.scheme.json"
+
+[[contributes.themes]]
+path = "themes/dracula-colorful.theme.json"
+editor-scheme = "themes/dracula-colorful.scheme.json"
+
+[[contributes.themes]]
+path = "themes/dracula-alucard.theme.json"
+editor-scheme = "themes/dracula-alucard.scheme.json"
+
+[[contributes.themes]]
+path = "themes/islands-dracula.theme.json"
+editor-scheme = "themes/dracula.scheme.json"
+
+[[contributes.themes]]
+path = "themes/islands-dracula-colorful.theme.json"
+editor-scheme = "themes/dracula-colorful.scheme.json"
+
+[[contributes.themes]]
+path = "themes/islands-dracula-alucard.theme.json"
+editor-scheme = "themes/dracula-alucard.scheme.json"
