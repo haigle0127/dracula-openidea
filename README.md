@@ -2,62 +2,66 @@
 
 <h1 align="center">Dracula For openIDEA</h1>
 
-<p align="center">把熟悉的那一抹粉紫，带到 OpenIDEA。</p>
+<p align="center"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
+
+<p align="center">Bring Dracula’s signature pink and purple to OpenIDEA.</p>
 
 <p align="center">
-  <a href="https://github.com/haigle0127/dracula-openidea/releases/latest"><strong>下载离线包</strong></a> ·
-  <a href="CHANGELOG.md">更新日志</a> ·
-  <a href="https://github.com/haigle0127/dracula-openidea/issues">反馈问题</a> ·
-  <a href="LICENSE">MIT 许可</a>
+  <a href="https://github.com/haigle0127/dracula-openidea/releases/latest"><strong>Download the plugin</strong></a> ·
+  <a href="CHANGELOG.md">Changelog (Chinese)</a> ·
+  <a href="https://github.com/haigle0127/dracula-openidea/issues">Report an issue</a> ·
+  <a href="LICENSE">MIT license</a>
 </p>
 
 <p align="center">
-  <img src="docs/preview.svg" width="100%" alt="同一段 Java 代码在 Dracula、Colorful 和 Alucard 三套配色中的效果">
+  <img src="docs/preview.svg" width="100%" alt="The same Java code in Dracula, Colorful, and Alucard">
 </p>
 
-[Dracula for JetBrains](https://github.com/dracula/jetbrains) 的独立社区移植版。一个插件，六款主题，覆盖工作台、编辑器、终端、运行控制台和 Git 差异视图。上图由主题文件中的真实色值绘制，底部色条取自控制台 ANSI 调色板。
+An independent community port of [Dracula for JetBrains](https://github.com/dracula/jetbrains). One plugin gives you six themes for the workbench, editor, terminal, run console, and Git diffs. The preview uses colors from the theme files, with a strip of ANSI console colors along the bottom of each panel.
 
-## 先挑一款
+## Pick a theme
 
-| 配色 | 经典界面 | Islands 界面 | 最容易看出的区别 |
+| Palette | Classic UI | Islands UI | What stands out |
 | --- | --- | --- | --- |
-| 经典深色 | **Dracula For openIDEA** | · Islands | 深蓝灰底，粉色关键字、青色类型、绿色函数，保留原版蓝灰色注释 |
-| 明亮深色 | · Colorful | · Islands Colorful | 注释更亮，橙色字段与浅灰色参数更容易分辨 |
-| 暖白浅色 | · Alucard | · Islands Alucard | 暖白底，莓红关键字、紫色类型和绿色字符串 |
+| Dracula | **Dracula For openIDEA** | · Islands | Pink keywords, cyan types, green functions, and the original blue-gray comments on a dark background |
+| Colorful | · Colorful | · Islands Colorful | Brighter comments, orange fields, and light gray parameters |
+| Alucard | · Alucard | · Islands Alucard | Berry-red keywords, purple types, and green strings on a warm ivory background |
 
-带 `·` 的名称都接在 `Dracula For openIDEA` 后面。每行的两款主题共用一套编辑器配色，Islands 版通过底色区分工具窗口和外框。喜欢经典的 Dracula，但觉得注释太暗？可以先试 **Colorful**。
+In OpenIDEA, each name starting with `·` follows `Dracula For openIDEA`. Both themes in each row share an editor color scheme. The Islands variant uses separate background colors for tool windows and the surrounding frame.
 
-## 安装
+Love classic Dracula but find the comments a little dim? Try **Colorful** first.
 
-1. 打开 [最新发布页](https://github.com/haigle0127/dracula-openidea/releases/latest)，在 **Assets** 中下载以 `.oiplugin` 结尾的文件，无需解压。
-2. 在 OpenIDEA 的 **设置 → 插件** 中点击齿轮，选择 **从插件包文件安装**（Install Plugin from Package File…），选中刚下载的文件。
-3. 在插件详情中点击你喜欢的主题旁边的 **应用**。以后可从 **设置 → 外观与行为 → 外观 → 主题** 随时切换。
+## Install
 
-发布者为 [haigle0127](https://github.com/haigle0127)，插件 ID 为 `haigle0127.dracula-openidea`。每个正式版离线包均附带发布者签名及独立的 SHA-256 校验文件。主题只有静态数据，不加载可执行模块，不申请网络、文件访问或进程权限。
+1. Open the [latest release](https://github.com/haigle0127/dracula-openidea/releases/latest). Under **Assets**, download the file ending in `.oiplugin`. No need to unpack it.
+2. In OpenIDEA, go to **Settings → Plugins**, click the gear icon, and choose **Install Plugin from Package File…**. Select the file you downloaded.
+3. On the plugin details page, click **Apply** next to your preferred theme. You can switch later under **Settings → Appearance & Behavior → Appearance → Theme**.
 
-**切换后代码颜色没变？** 将 **设置 → 编辑器 → 配色方案** 调回 **主题默认**（Theme default）。如果只想换代码配色，也可以在这里单独选择。自定义强调色会覆盖主题的部分按钮配色。
+[haigle0127](https://github.com/haigle0127) publishes this plugin as `haigle0127.dracula-openidea`. Each release includes a signed package and a separate SHA-256 checksum file. The plugin contains only static theme data and assets. It runs no code and requests no permissions.
 
-## 我为什么要移植它
+**Did the UI change while your code colors stayed the same?** Set **Settings → Editor → Color Scheme** to **Theme default**. You can also choose a scheme there to change just the editor colors. A custom accent color can override some button colors.
 
-我很喜欢 [OpenIDEA](https://openidea.sh/zh/contribute/setup) 给主题作者留的自由。项目树、编辑器、终端都能细调，界面主题和代码配色还能分开选。最让我惊喜的是，这一切用几份数据文件就能做到。想给每天写代码的地方换个颜色，连一行插件运行时代码都不用写。这个设计很漂亮。
+## Why I ported Dracula
 
-把 Dracula 搬过来，最先对上的当然是 `#282a36`。可背景一对，旁边那条发灰的行号栏反倒更显眼了。再看一段 Java，注解和泛型参数也还没回到熟悉的颜色。于是我又翻回原版 XML，逐项对照，把这些地方一处处补上。
+One thing I love about [OpenIDEA](https://openidea.sh/en/contribute/setup) is how much control it gives theme authors. I can fine-tune the project tree, editor, and terminal, and you can mix your favorite UI with a different editor scheme. The best part? A few data files do it all. I didn’t have to write a single line of runtime code to change the look of the place where I spend my day writing code.
 
-要说这次移植哪里最让我「呕心沥血」，就是那些单看一张截图很难留意的小地方。深色项目树里的 Git 删除标记够不够醒目？Alucard 的光标移到函数上时，函数名会不会和当前行融在一起？我把六款主题各自的前景色和背景色配成对，算过对比度，再回头调色。经典版的注释我还是舍不得改，给喜欢亮一点的朋友保留了 Colorful。
+The first color I matched was Dracula’s familiar background, `#282a36`. That made the gray gutter behind the line numbers stand out. Java annotations and generic type parameters still looked off, too. So I went back to the original XML and matched the colors one by one.
 
-## 致谢
+I poured the most care into details you might miss in a screenshot. Can you spot a deleted file in a dark project tree? In Alucard, can you still read a function name when the cursor lands on its line? I checked foreground and background contrast across all six themes and adjusted the colors. I couldn’t bring myself to change Dracula’s classic comments, so I kept Colorful for anyone who likes them brighter.
 
-感谢 [Zeno Rocha](https://zenorocha.com/) 和 [Dracula 社区](https://draculatheme.com/about)。我一直觉得 Dracula 最妙的地方，是敢把粉、紫、绿、黄都放在同一屏里，还能让人一眼顺着颜色读懂代码。
+## Credits
 
-特别感谢 [Zihan Ma](https://github.com/WhiteVermouth) 和 [JetBrains 版的贡献者们](https://github.com/dracula/jetbrains/graphs/contributors)。从语言细节到控制台，再到暖白的 Alucard，你们长期打磨的配色，是这份移植最重要的底稿。也感谢 [OpenIDEA 团队](https://github.com/l0ng-ai/openidea) 提供清晰的主题规范、转换工具和开放的插件生态。
+Thank you to [Zeno Rocha](https://zenorocha.com/) and the [Dracula community](https://draculatheme.com/about). What I’ve always loved about Dracula is how pink, purple, green, and yellow can share a screen and still guide your eye through the code.
 
-本项目由 **haigle0127** 独立移植和维护。原版配色和图标取自 [dracula/jetbrains 的 8498ba7 版本](https://github.com/dracula/jetbrains/tree/8498ba7de549244b4307b30abc8ae0c26d270c38)，保留上游 [MIT 版权声明](LICENSE)。图标的填充样式已转换为 SVG 展示属性。
+Special thanks to [Zihan Ma](https://github.com/WhiteVermouth) and the [JetBrains theme contributors](https://github.com/dracula/jetbrains/graphs/contributors). Your work on language-specific highlighting, console colors, and the warm Alucard palette gave me a wonderful starting point. Thanks also to the [OpenIDEA team](https://github.com/l0ng-ai/openidea) for the clear theme guide, the conversion tools, and an open plugin ecosystem.
 
-## 本地修改与打包
+**haigle0127** independently ported and maintains this project. The original colors and icon come from [dracula/jetbrains at 8498ba7](https://github.com/dracula/jetbrains/tree/8498ba7de549244b4307b30abc8ae0c26d270c38). The [MIT license](LICENSE) preserves the upstream copyright notice. I converted the icon’s fill styles to SVG presentation attributes.
 
-对照 [主题插件规范](https://openidea.sh/en/plugins/guides/themes) 修改 `themes/*.theme.json` 中的界面颜色，或修改 `themes/*.scheme.json` 中的编辑器和终端颜色。两者的配对关系写在 [plugin.toml](plugin.toml) 里。可以直接从磁盘安装项目目录。
+## Customize and package locally
 
-安装 [OpenIDEA 插件工具](https://openidea.sh/en/plugins/quickstart) 后，在仓库根目录执行以下命令。预览脚本只需要 Python 3.11 或更高版本。
+Edit `themes/*.theme.json` for UI colors and `themes/*.scheme.json` for editor and terminal colors. [plugin.toml](plugin.toml) pairs each theme with its editor scheme. See the [OpenIDEA theme guide](https://openidea.sh/en/plugins/guides/themes) for the available settings. You can install the project directory directly from disk.
+
+To regenerate the preview and build a local package, install the [OpenIDEA plugin CLI](https://openidea.sh/en/plugins/quickstart) and run these commands from the repository root. The preview script requires Python 3.11 or later.
 
 ```sh
 python scripts/preview.py
@@ -66,4 +70,4 @@ openidea-plugin pack . --out preview.oiplugin
 openidea-plugin check preview.oiplugin
 ```
 
-上面的命令生成本地未签名包。正式发布时按 [签名指南](https://openidea.sh/en/plugins/publishing/packaging) 在本机签名，上传至对应版本的 GitHub Release，再向 [OpenIDEA 社区注册表](https://github.com/l0ng-ai/openidea-plugins) 提交版本、下载地址和 SHA-256。
+These commands produce an unsigned local package. For a public release, [sign the package locally](https://openidea.sh/en/plugins/publishing/packaging), upload it to the corresponding GitHub Release, and submit the version, download URL, and SHA-256 checksum to the [OpenIDEA community registry](https://github.com/l0ng-ai/openidea-plugins).
